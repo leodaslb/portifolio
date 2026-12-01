@@ -51,10 +51,9 @@
             <div class="typewriter-wrap">
                 <h1 class="hero-name">LEONARDO</h1>
             </div>
-            <h2 class="hero-role">Estudante de <span class="accent">Desenvolvimento de Software</span></h2>
+            <h2 class="hero-role">Desenvolvimento de software <span class="accent">e testes eletrônicos</span></h2>
             <p class="hero-description">
-                Cursando Tecnologia em Desenvolvimento de Software Multiplataforma na FATEC São José dos Campos.
-                Apaixonado por arquitetar soluções eficientes — do banco de dados à interface, passando por APIs robustas e experiências fluidas.
+                Na Ericsson, investigo falhas em estações de teste e uso Python para automatizar medições de radiofrequência. Na FATEC São José dos Campos, desenvolvo aplicações web e mobile.
             </p>
             <div class="hero-actions">
                 <a href="#projetos" class="btn-primary">Ver Projetos</a>
@@ -77,13 +76,13 @@
             <div class="about-grid">
                 <div class="about-text">
                     <p>
-                        Olá! Sou <strong>Leonardo</strong>, estudante do 3º semestre de <strong>Tecnologia em Desenvolvimento de Software Multiplataforma</strong> na FATEC São José dos Campos, com formação técnica prévia em Análise e Desenvolvimento de Sistemas e Eletrônica pela ETEC e CEPHAS.
+                        Olá! Sou <strong>Leonardo</strong>, estudante do 4º semestre de <strong>Tecnologia em Desenvolvimento de Software Multiplataforma</strong> na FATEC São José dos Campos, com formação técnica prévia em Análise e Desenvolvimento de Sistemas e Eletrônica pela ETEC e CEPHAS.
                     </p>
                     <p>
-                        Meu objetivo profissional é atuar como <strong>Desenvolvedor Full Stack</strong>, com foco em construção de APIs RESTful, aplicações web escaláveis e soluções multiplataforma que resolvam problemas reais.
+                        Trabalho como <strong>Técnico de Manutenção e Testes Pleno</strong>. Quando uma calibração falha, preciso descobrir se a origem está no equipamento, no caminho do sinal ou na configuração usada pelo software.
                     </p>
                     <p>
-                        Tenho interesse especial em <strong>arquitetura de software</strong>, integração entre sistemas, experiência do usuário e boas práticas de desenvolvimento ágil (Scrum).
+                        Na faculdade, gosto de acompanhar o dado de ponta a ponta. No KayTrack, cuidei de como os registros de comércio exterior seriam armazenados e consultados. No Chronos, integrei o serviço que registra as ações realizadas no sistema.
                     </p>
                     <div class="about-interests">
                         <span class="interest-tag">Full Stack Dev</span>
@@ -95,7 +94,7 @@
                 </div>
                 <div class="about-stats">
                     <div class="stat-card">
-                        <span class="stat-number">3</span>
+                        <span class="stat-number">5</span>
                         <span class="stat-label">Projetos Acadêmicos</span>
                     </div>
                     <div class="stat-card">
@@ -103,12 +102,12 @@
                         <span class="stat-label">Formações</span>
                     </div>
                     <div class="stat-card">
-                        <span class="stat-number">7+</span>
-                        <span class="stat-label">Tecnologias</span>
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">Anos na Ericsson</span>
                     </div>
                     <div class="stat-card">
-                        <span class="stat-number">2</span>
-                        <span class="stat-label">Anos de Estudo</span>
+                        <span class="stat-number">4º</span>
+                        <span class="stat-label">Semestre de DSM</span>
                     </div>
                 </div>
             </div>
@@ -136,7 +135,7 @@
                                     <span class="badge badge-active">Em andamento</span>
                                 </div>
                                 <p class="timeline-institution">FATEC São José dos Campos</p>
-                                <p class="timeline-period">2024 – Presente · 3º Semestre</p>
+                                <p class="timeline-period">2024 – Presente · 4º Semestre</p>
                             </div>
                         </div>
                         <div class="timeline-item">
@@ -326,11 +325,37 @@
                 <p class="section-subtitle">Projetos desenvolvidos durante o curso. Clique em qualquer card para ver detalhes completos.</p>
             </div>
             <div class="projects-grid">
+                <article class="project-card" onclick="openModal('modal-vulture')">
+                    <div class="project-card-header">
+                        <div class="project-num">01</div>
+                        <div class="project-tags"><span class="ptag">IoT</span> <span class="ptag">Web</span></div>
+                    </div>
+                    <h3 class="project-name">AgriTech · Equipe Vulture</h3>
+                    <p class="project-short">Atuei no desenvolvimento e nos testes de integração da solução que leva medições de estações meteorológicas a uma plataforma de monitoramento agrícola.</p>
+                    <div class="project-card-footer">
+                        <span class="project-type">Integração de hardware e software · 4º semestre</span>
+                        <button type="button" class="project-more" aria-label="Ver detalhes sobre AgriTech">Ver detalhes →</button>
+                    </div>
+                </article>
+
+                <article class="project-card" onclick="openModal('modal-orca')">
+                    <div class="project-card-header">
+                        <div class="project-num">02</div>
+                        <div class="project-tags"><span class="ptag">React Native</span> <span class="ptag">NestJS</span></div>
+                    </div>
+                    <h3 class="project-name">Orça Finance</h3>
+                    <p class="project-short">Aplicativo para registrar receitas e despesas e acompanhar orçamento e metas de economia pelo celular.</p>
+                    <div class="project-card-footer">
+                        <span class="project-type">Desenvolvimento mobile</span>
+                        <button type="button" class="project-more" aria-label="Ver detalhes sobre Orça Finance">Ver detalhes →</button>
+                    </div>
+                </article>
+
 
                 <!-- Projeto 1 -->
                 <div class="project-card" onclick="openModal('modal-chronos')">
                     <div class="project-card-header">
-                        <div class="project-num">01</div>
+                        <div class="project-num">03</div>
                         <div class="project-tags">
                             <span class="ptag">Java</span>
                             <span class="ptag">React</span>
@@ -338,7 +363,7 @@
                         </div>
                     </div>
                     <h3 class="project-name">Chronos</h3>
-                    <p class="project-short">Plataforma para gestão de equipes e apontamento de horas trabalhadas, com autenticação em três níveis e dashboards gerenciais.</p>
+                    <p class="project-short">Para o sistema de apontamento de horas, desenvolvi as telas de Projetos e Profissionais e integrei o microsserviço de auditoria.</p>
                     <div class="project-card-footer">
                         <span class="project-type">Fullstack · 3º Semestre</span>
                         <span class="project-more">Ver detalhes →</span>
@@ -348,7 +373,7 @@
                 <!-- Projeto 2 -->
                 <div class="project-card" onclick="openModal('modal-newe')">
                     <div class="project-card-header">
-                        <div class="project-num">02</div>
+                        <div class="project-num">04</div>
                         <div class="project-tags">
                             <span class="ptag">Next.js</span>
                             <span class="ptag">Node.js</span>
@@ -356,7 +381,7 @@
                         </div>
                     </div>
                     <h3 class="project-name">Newe Log</h3>
-                    <p class="project-short">Plataforma integrada para centralização de processos operacionais e automação de tarefas manuais de uma empresa de logística.</p>
+                    <p class="project-short">Coordenei a equipe como Scrum Master e participei da construção das telas em React para reunir vendas, fretes e faturamento.</p>
                     <div class="project-card-footer">
                         <span class="project-type">Fullstack · 2º Semestre</span>
                         <span class="project-more">Ver detalhes →</span>
@@ -366,7 +391,7 @@
                 <!-- Projeto 3 -->
                 <div class="project-card" onclick="openModal('modal-kaytrack')">
                     <div class="project-card-header">
-                        <div class="project-num">03</div>
+                        <div class="project-num">05</div>
                         <div class="project-tags">
                             <span class="ptag">Python</span>
                             <span class="ptag">Flask</span>
@@ -374,7 +399,7 @@
                         </div>
                     </div>
                     <h3 class="project-name">KayTrack</h3>
-                    <p class="project-short">Aplicação web de consulta e análise de dados públicos sobre balança comercial dos municípios paulistas, com gráficos comparativos.</p>
+                    <p class="project-short">Modelei o banco e preparei os dados de comércio exterior para comparar importações e exportações dos municípios paulistas.</p>
                     <div class="project-card-footer">
                         <span class="project-type">Python + Dados · 1º Semestre</span>
                         <span class="project-more">Ver detalhes →</span>
@@ -492,7 +517,7 @@
         <div class="modal">
             <button class="modal-close" onclick="closeModal('modal-chronos')">✕</button>
             <div class="modal-header">
-                <span class="modal-num">01</span>
+                <span class="modal-num">03</span>
                 <div>
                     <h2 class="modal-title">Chronos</h2>
                     <p class="modal-subtitle">Plataforma de Apontamento de Horas (API)</p>
@@ -519,16 +544,8 @@
                     </div>
                 </div>
                  <div class="modal-section">
-                    <h4>Soft Skills</h4>
-                    <h5>Comunicação:</h5>
-                    <p>Nesse projeto a comunicação foi a softskill mais desenvolvida, devido a recente mudança de equipe, foi necessario adaptação :e melhor relação com novos colegas</p>
-                    <h5>Resolução de problemas: </h5>
-                    <p>A arquitetura de Microserviços com java Spring Boot, acrescentou um grande desafio e necessidade de soluções conforme o desenvolvimento do projeto, principalmente a resolução de problema referente a 
-                        a divisão e comunicação entre multiplo serviços
-                    </p>
-                    <h5>Trabalho em equipe:</h5>
-                    <p>Essa arquitetura de Microserviço exige constante integração com o desenvolvimento junto aos colegas, principalmente ligada a continuação de tarefas em comum, e desenvolvimento em conjunto dos mesmos microserviços</p>
-               
+                    <h4>Trabalho em equipe</h4>
+                    <p>Ao entrar em uma nova equipe, precisei combinar com os colegas como dividir as tarefas e integrar mudanças nos microsserviços em que trabalhávamos juntos.</p>
                 </div>
                 <div class="modal-section">
                     <h4>⚡ Desafio Técnico</h4>
@@ -540,7 +557,7 @@
                 </div>
                 <div class="modal-section">
                     <h4>👤 Atuação</h4>
-                    <p>Projeto com grande versatilidade, contribui no desenvolvimento do frontend em react, nas paginas de Projetos, e Profissionais, e tbm desenvolvendo e integrando o microserviço de auditoria com Java Spring.</p>
+                    <p>Desenvolvi as telas de Projetos e Profissionais em React e integrei o microsserviço de auditoria em Java com Spring Boot.</p>
                 </div>
                 <div class="modal-section">
                     <h4>🖼️ Demonstração Visual</h4>
@@ -560,7 +577,7 @@
         <div class="modal">
             <button class="modal-close" onclick="closeModal('modal-newe')">✕</button>
             <div class="modal-header">
-                <span class="modal-num">02</span>
+                <span class="modal-num">04</span>
                 <div>
                     <h2 class="modal-title">Newe Log</h2>
                     <p class="modal-subtitle">Plataforma Integrada (CodeX)</p>
@@ -595,7 +612,7 @@
                 </div>
                 <div class="modal-section">
                     <h4>👤 Atuação</h4>
-                    <p>Atuação como <strong>Scrum Master e Desenvolvedor</strong>, coordenando o time e contribuindo diretamente com o desenvolvimento das funcionalidades. Contribuindo com o design visual do projeto, e eleboração do front end em React, FrameWork aprendido durante o semestre e projeto</p>
+                    <p>Atuei como Scrum Master e desenvolvedor. Coordenei o trabalho da equipe e participei do design e da implementação das telas em React.</p>
                 </div>
                 <div class="modal-section">
                     <h4>🖼️ Demonstração Visual</h4>
@@ -615,7 +632,7 @@
         <div class="modal">
             <button class="modal-close" onclick="closeModal('modal-kaytrack')">✕</button>
             <div class="modal-header">
-                <span class="modal-num">03</span>
+                <span class="modal-num">05</span>
                 <div>
                     <h2 class="modal-title">KayTrack</h2>
                     <p class="modal-subtitle">Análise de Dados Abertos</p>
@@ -651,7 +668,7 @@
                 </div>
                 <div class="modal-section">
                     <h4>👤 Atuação</h4>
-                    <p>Fui responsalvel por toda analise de dados e arquitetura do banco, devido a alta quantidade de dados, cerca de 7 milhões de linha, foi necessario desenvolver uma estrategia para que o sistem ficasse fluido e não acabasse com a memoria Ram.</p>
+                    <p>Fiquei responsável pela análise dos dados e pela arquitetura do banco. Usei índices e pré-cálculos para atender às consultas por município e período.</p>
                 </div>
                 <div class="modal-section">
                     <h4>🖼️ Demonstração Visual</h4>
@@ -667,6 +684,45 @@
         </div>
     </div>
 
+
+
+    <div class="modal-overlay" id="modal-vulture" onclick="closeModalOutside(event, 'modal-vulture')">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-vulture">
+            <button class="modal-close" aria-label="Fechar" onclick="closeModal('modal-vulture')">✕</button>
+            <div class="modal-header">
+                <span class="modal-num">01</span>
+                <div><h2 class="modal-title" id="titulo-vulture">AgriTech · Equipe Vulture</h2><p class="modal-subtitle">Estações de medição</p></div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h4>Da estação à interface</h4>
+                    <p>As estações enviam medições por MQTT. Serviços em Python processam as leituras, o PostgreSQL armazena os dados tratados e uma interface em Next.js permite consultá-los.</p>
+                </div>
+                <div class="modal-section">
+                    <h4>Minha atuação</h4>
+                    <p>Integrei a equipe de desenvolvimento com responsabilidade pelos testes de integração.</p>
+                </div>
+                <a class="btn-primary" href="https://github.com/Vulture-API/API-DSM-4SEMESTRE-2026">Ver repositório →</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modal-orca" onclick="closeModalOutside(event, 'modal-orca')">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-orca">
+            <button class="modal-close" aria-label="Fechar" onclick="closeModal('modal-orca')">✕</button>
+            <div class="modal-header">
+                <span class="modal-num">02</span>
+                <div><h2 class="modal-title" id="titulo-orca">Orça Finance</h2><p class="modal-subtitle">Finanças pessoais no Android</p></div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h4>Como os dados chegam ao celular</h4>
+                    <p>O app Android, feito com React Native e Expo, consulta uma API em NestJS via REST. O backend autentica o usuário e controla o acesso aos dados financeiros de cada perfil.</p>
+                </div>
+                <a class="btn-primary" href="https://github.com/leodaslb/Mobile-orca-finance">Ver repositório →</a>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
