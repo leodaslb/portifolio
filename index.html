@@ -19,7 +19,6 @@
                 <li><a href="#curriculo" class="nav-link">Currículo</a></li>
                 <li><a href="#habilidades" class="nav-link">Skills</a></li>
                 <li><a href="#projetos" class="nav-link">Projetos</a></li>
-                <li><a href="#academico" class="nav-link">Acadêmico</a></li>
                 <li><a href="#eventos" class="nav-link">Eventos</a></li>
                 <li><a href="#contato" class="nav-link cta">Contato</a></li>
             </ul>
@@ -36,7 +35,6 @@
             <li><a href="#curriculo" class="nav-link">Currículo</a></li>
             <li><a href="#habilidades" class="nav-link">Skills</a></li>
             <li><a href="#projetos" class="nav-link">Projetos</a></li>
-            <li><a href="#academico" class="nav-link">Acadêmico</a></li>
             <li><a href="#eventos" class="nav-link">Eventos</a></li>
             <li><a href="#contato" class="nav-link">Contato</a></li>
         </ul>
@@ -47,13 +45,13 @@
         <div class="hero-bg-grid"></div>
         <div class="hero-glow"></div>
         <div class="hero-content">
-            <p class="hero-tag"><span class="dot"></span> Disponível para oportunidades</p>
+            <p class="hero-tag"><span class="dot"></span> Portfólio acadêmico</p>
             <div class="typewriter-wrap">
                 <h1 class="hero-name">LEONARDO</h1>
             </div>
-            <h2 class="hero-role">Desenvolvimento de software <span class="accent">e testes eletrônicos</span></h2>
+            <h2 class="hero-role">Desenvolvimento de Software <span class="accent">Multiplataforma</span></h2>
             <p class="hero-description">
-                Na Ericsson, investigo falhas em estações de teste e uso Python para automatizar medições de radiofrequência. Na FATEC São José dos Campos, desenvolvo aplicações web e mobile.
+                Na FATEC São José dos Campos, desenvolvo aplicações web e mobile em equipe. Aqui compartilho os projetos de cada semestre e as decisões que tomei ao construir cada um.
             </p>
             <div class="hero-actions">
                 <a href="#projetos" class="btn-primary">Ver Projetos</a>
@@ -79,11 +77,9 @@
                         Olá! Sou <strong>Leonardo</strong>, estudante do 4º semestre de <strong>Tecnologia em Desenvolvimento de Software Multiplataforma</strong> na FATEC São José dos Campos, com formação técnica prévia em Análise e Desenvolvimento de Sistemas e Eletrônica pela ETEC e CEPHAS.
                     </p>
                     <p>
-                        Trabalho como <strong>Técnico de Manutenção e Testes Pleno</strong>. Quando uma calibração falha, preciso descobrir se a origem está no equipamento, no caminho do sinal ou na configuração usada pelo software.
-                    </p>
-                    <p>
                         Na faculdade, gosto de acompanhar o dado de ponta a ponta. No KayTrack, cuidei de como os registros de comércio exterior seriam armazenados e consultados. No Chronos, integrei o serviço que registra as ações realizadas no sistema.
                     </p>
+                    <p>Além da graduação, atuo na Ericsson como técnico de manutenção e testes.</p>
                     <div class="about-interests">
                         <span class="interest-tag">Full Stack Dev</span>
                         <span class="interest-tag">APIs REST</span>
@@ -102,8 +98,8 @@
                         <span class="stat-label">Formações</span>
                     </div>
                     <div class="stat-card">
-                        <span class="stat-number">5</span>
-                        <span class="stat-label">Anos na Ericsson</span>
+                        <span class="stat-number">2</span>
+                        <span class="stat-label">Formações técnicas</span>
                     </div>
                     <div class="stat-card">
                         <span class="stat-number">4º</span>
@@ -325,7 +321,8 @@
                 <p class="section-subtitle">Projetos desenvolvidos durante o curso. Clique em qualquer card para ver detalhes completos.</p>
             </div>
             <div class="projects-grid">
-                <article class="project-card" onclick="openModal('modal-vulture')">
+                <article class="project-card" onclick="openModal('modal-vulture', this)">
+                    <div class="project-preview project-flow"><span>Estação</span><i></i><span>MQTT</span><i></i><span>Painel</span></div>
                     <div class="project-card-header">
                         <div class="project-num">01</div>
                         <div class="project-tags"><span class="ptag">IoT</span> <span class="ptag">Web</span></div>
@@ -338,22 +335,24 @@
                     </div>
                 </article>
 
-                <article class="project-card" onclick="openModal('modal-orca')">
+                <article class="project-card" onclick="openModal('modal-orca', this)">
+                    <div class="project-preview project-flow"><span>Android</span><i></i><span>REST</span><i></i><span>NestJS</span></div>
                     <div class="project-card-header">
                         <div class="project-num">02</div>
                         <div class="project-tags"><span class="ptag">React Native</span> <span class="ptag">NestJS</span></div>
                     </div>
                     <h3 class="project-name">Orça Finance</h3>
-                    <p class="project-short">Aplicativo para registrar receitas e despesas e acompanhar orçamento e metas de economia pelo celular.</p>
+                    <p class="project-short">Desenvolvi um app Android para planejar compras e acompanhar gastos. Ele compara preços com o histórico de um produto e converte despesas em moeda estrangeira para reais.</p>
                     <div class="project-card-footer">
-                        <span class="project-type">Desenvolvimento mobile</span>
+                        <span class="project-type">Projeto individual · Mobile e backend</span>
                         <button type="button" class="project-more" aria-label="Ver detalhes sobre Orça Finance">Ver detalhes →</button>
                     </div>
                 </article>
 
 
                 <!-- Projeto 1 -->
-                <div class="project-card" onclick="openModal('modal-chronos')">
+                <div class="project-card" onclick="openModal('modal-chronos', this)">
+                    <div class="project-preview"><img loading="lazy" src="previews/chronos.jpg" alt="Interface do Chronos"></div>
                     <div class="project-card-header">
                         <div class="project-num">03</div>
                         <div class="project-tags">
@@ -366,12 +365,13 @@
                     <p class="project-short">Para o sistema de apontamento de horas, desenvolvi as telas de Projetos e Profissionais e integrei o microsserviço de auditoria.</p>
                     <div class="project-card-footer">
                         <span class="project-type">Fullstack · 3º Semestre</span>
-                        <span class="project-more">Ver detalhes →</span>
+                        <button class="project-more" type="button" aria-label="Ver detalhes sobre Chronos">Ver detalhes →</button>
                     </div>
                 </div>
 
                 <!-- Projeto 2 -->
-                <div class="project-card" onclick="openModal('modal-newe')">
+                <div class="project-card" onclick="openModal('modal-newe', this)">
+                    <div class="project-preview"><img loading="lazy" src="previews/newe.jpg" alt="Interface do Newe Log"></div>
                     <div class="project-card-header">
                         <div class="project-num">04</div>
                         <div class="project-tags">
@@ -384,12 +384,13 @@
                     <p class="project-short">Coordenei a equipe como Scrum Master e participei da construção das telas em React para reunir vendas, fretes e faturamento.</p>
                     <div class="project-card-footer">
                         <span class="project-type">Fullstack · 2º Semestre</span>
-                        <span class="project-more">Ver detalhes →</span>
+                        <button class="project-more" type="button" aria-label="Ver detalhes sobre Newe Log">Ver detalhes →</button>
                     </div>
                 </div>
 
                 <!-- Projeto 3 -->
-                <div class="project-card" onclick="openModal('modal-kaytrack')">
+                <div class="project-card" onclick="openModal('modal-kaytrack', this)">
+                    <div class="project-preview"><img loading="lazy" src="previews/kaytrack.jpg" alt="Interface do KayTrack"></div>
                     <div class="project-card-header">
                         <div class="project-num">05</div>
                         <div class="project-tags">
@@ -402,7 +403,7 @@
                     <p class="project-short">Modelei o banco e preparei os dados de comércio exterior para comparar importações e exportações dos municípios paulistas.</p>
                     <div class="project-card-footer">
                         <span class="project-type">Python + Dados · 1º Semestre</span>
-                        <span class="project-more">Ver detalhes →</span>
+                        <button class="project-more" type="button" aria-label="Ver detalhes sobre KayTrack">Ver detalhes →</button>
                     </div>
                 </div>
                 
@@ -514,8 +515,8 @@
 
     <!-- Modal Chronos -->
     <div class="modal-overlay" id="modal-chronos" onclick="closeModalOutside(event, 'modal-chronos')">
-        <div class="modal">
-            <button class="modal-close" onclick="closeModal('modal-chronos')">✕</button>
+        <div class="modal" role="dialog" aria-modal="true" aria-label="Chronos">
+            <button class="modal-close" aria-label="Fechar" onclick="closeModal('modal-chronos')">✕</button>
             <div class="modal-header">
                 <span class="modal-num">03</span>
                 <div>
@@ -562,7 +563,7 @@
                 <div class="modal-section">
                     <h4>🖼️ Demonstração Visual</h4>
                     <div class="modal-demo-placeholder">
-                      <img src="./gifs/api3semeste.gif" alt="GIF de demonstração do Chronos">
+                      <img loading="lazy" data-src="./gifs/api3semeste.gif" alt="GIF de demonstração do Chronos">
                     </div>
                 </div>
                 <div class="modal-footer">
@@ -574,8 +575,8 @@
 
     <!-- Modal Newe Log -->
     <div class="modal-overlay" id="modal-newe" onclick="closeModalOutside(event, 'modal-newe')">
-        <div class="modal">
-            <button class="modal-close" onclick="closeModal('modal-newe')">✕</button>
+        <div class="modal" role="dialog" aria-modal="true" aria-label="Newe Log">
+            <button class="modal-close" aria-label="Fechar" onclick="closeModal('modal-newe')">✕</button>
             <div class="modal-header">
                 <span class="modal-num">04</span>
                 <div>
@@ -617,7 +618,7 @@
                 <div class="modal-section">
                     <h4>🖼️ Demonstração Visual</h4>
                     <div class="modal-demo-placeholder">
-                       <img src="./gifs/api2semeste.gif" alt="GIF de demonstração do Chronos">
+                       <img loading="lazy" data-src="./gifs/api2semeste.gif" alt="Demonstração do Newe Log">
                     </div>
                 </div>
                 <div class="modal-footer">
@@ -629,8 +630,8 @@
 
     <!-- Modal KayTrack -->
     <div class="modal-overlay" id="modal-kaytrack" onclick="closeModalOutside(event, 'modal-kaytrack')">
-        <div class="modal">
-            <button class="modal-close" onclick="closeModal('modal-kaytrack')">✕</button>
+        <div class="modal" role="dialog" aria-modal="true" aria-label="KayTrack">
+            <button class="modal-close" aria-label="Fechar" onclick="closeModal('modal-kaytrack')">✕</button>
             <div class="modal-header">
                 <span class="modal-num">05</span>
                 <div>
@@ -673,7 +674,7 @@
                 <div class="modal-section">
                     <h4>🖼️ Demonstração Visual</h4>
                     <div class="modal-demo-placeholder">
-                       <img src="./gifs/api1semestre.gif" alt="GIF de demonstração do Chronos">
+                       <img loading="lazy" data-src="./gifs/api1semestre.gif" alt="Demonstração do KayTrack">
                     </div>
                 </div>
                 <div class="modal-footer">
@@ -712,12 +713,21 @@
             <button class="modal-close" aria-label="Fechar" onclick="closeModal('modal-orca')">✕</button>
             <div class="modal-header">
                 <span class="modal-num">02</span>
-                <div><h2 class="modal-title" id="titulo-orca">Orça Finance</h2><p class="modal-subtitle">Finanças pessoais no Android</p></div>
+                <div><h2 class="modal-title" id="titulo-orca">Orça Finance</h2><p class="modal-subtitle">Projeto individual de finanças pessoais para Android</p></div>
             </div>
             <div class="modal-body">
                 <div class="modal-section">
-                    <h4>Como os dados chegam ao celular</h4>
-                    <p>O app Android, feito com React Native e Expo, consulta uma API em NestJS via REST. O backend autentica o usuário e controla o acesso aos dados financeiros de cada perfil.</p>
+                    <h4>Do orçamento à decisão de compra</h4>
+                    <p>Quanto uma compra parcelada compromete o orçamento dos próximos meses? No Orça Finance, o usuário pode simular essa decisão, acompanhar metas de economia e comparar o que planejou gastar com o que realmente saiu da conta.</p>
+                </div>
+                <div class="modal-section">
+                    <h4>Minha atuação</h4>
+                    <p>Desenvolvi o projeto individualmente em três sprints. Criei as telas em React Native com Expo, modelei os dados em PostgreSQL com Prisma e implementei a API REST em NestJS. No backend, validei o acesso por perfil para que cada usuário consulte apenas seus próprios dados financeiros.</p>
+                </div>
+                <div class="modal-section">
+                    <h4>Integrações na prática</h4>
+                    <p>Para comparar uma oferta com o histórico de preços do produto, integrei a PricesAPI. Para compras em outra moeda, usei a Frankfurter para consultar a cotação referente à data da compra e registrar tanto o valor original quanto o equivalente em reais.</p>
+                    <p>Também integrei a Cloudinary para guardar fotos de recibos vinculadas às despesas e a GNews para trazer notícias econômicas em português ao aplicativo.</p>
                 </div>
                 <a class="btn-primary" href="https://github.com/leodaslb/Mobile-orca-finance">Ver repositório →</a>
             </div>
